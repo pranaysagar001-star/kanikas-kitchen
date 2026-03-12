@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-cream antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(166, 29, 45, 0.2), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(212, 169, 90, 0.14), transparent 24%),
+    linear-gradient(180deg, #120c0a 0%, #18100d 46%, #120c0a 100%);
+}
+
+section {
+  @apply scroll-mt-24;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-heading {
+  @apply font-serif text-3xl font-semibold tracking-wide text-cream sm:text-4xl;
+}
+
+.section-copy {
+  @apply max-w-2xl text-sm leading-7 text-cream/75 sm:text-base;
+}
+
+.gold-border {
+  @apply border border-gold/25;
+}
+
+.gold-button {
+  @apply inline-flex items-center justify-center rounded-full border border-gold bg-gold px-5 py-3 text-sm font-semibold text-background transition duration-300 hover:-translate-y-0.5 hover:bg-[#e2bc78];
+}
+
+.ghost-button {
+  @apply inline-flex items-center justify-center rounded-full border border-cream/25 bg-white/5 px-5 py-3 text-sm font-semibold text-cream transition duration-300 hover:-translate-y-0.5 hover:border-gold/60 hover:text-gold;
+}
+
+.card-surface {
+  @apply rounded-[28px] border border-white/10 bg-white/5 backdrop-blur-sm;
+}
